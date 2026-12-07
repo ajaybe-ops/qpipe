@@ -1,0 +1,41 @@
+# Stage 1: exact + near-duplicate removal.
+# Every key must exist in qpipe.stage1.DEFAULT_STAGE1; unknown keys are rejected.
+shingle_mode: word          # word | char | hybrid
+word_shingles: 5
+char_shingles: 5
+num_perm: 128
+bands: 32                   # 32 x 4 = 128; P(candidate | J=0.8) ~ 0.997
+rows: 4
+seed: 20240501
+min_jaccard: 0.80           # precision-first operating point; see results/stage1.md
+band_key_salt: 17
+max_bucket_size: 256        # skew cap: larger buckets are sampled, never exploded
+max_pairs_per_doc: 4096
+max_char_shingles: 200000
+
+boilerplate:
+  enabled: true
+  first_k: 3
+  last_k: 3
+  min_count_frac: 0.01
+  min_count: 10
+  min_line_chars: 8
+  max_strip_lines: 6
+  # Template body lines are masked for shingling, not deleted from output.
+  mask_template_lines: true
+  template_min_count_frac: 0.02
+  template_min_count: 40
+  template_min_line_chars: 24
+
+policy:
+  representative: longest   # longest | first | min_id
+  keep_boilerplate: false
+  # Invoices / stats tables share a skeleton but differ in facts. Never merge
+  # two docs whose numeric token sets disagree by more than this.
+  numeric_conflict_guard: true
+  numeric_jaccard_min: 0.34
+  numeric_min_tokens: 1
+  # If both docs carry a different non-empty answer/code, never merge them.
+  # No-op for web docs, which lack these keys.
+  semantic_conflict_guard: true
+  semantic_keys: [answer, code]

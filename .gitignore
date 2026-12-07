@@ -1,0 +1,16 @@
+# Generated corpora (reproduce with: python experiments/gen_corpus.py ...)
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

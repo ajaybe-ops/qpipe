@@ -1,0 +1,24 @@
+# Price sheet for the cost model. Change these, not the conclusions.
+# Compute: 64-vCPU spot node, A100-80GB spot, 40% MFU.
+node_usd_hr: 0.80
+node_vcpu: 64
+gpu_usd_hr: 1.20
+gpu_peak_flops: 3.12e+14
+gpu_mfu: 0.40
+sandbox_usd_vcpu_hr: 0.04
+
+# Storage: USD per TB-month, 2-month working window.
+s3_std_usd_tb_month: 23.0
+s3_ia_usd_tb_month: 12.5
+glacier_usd_tb_month: 1.0
+storage_months: 2.0
+
+# Tokens: teacher generation and judge/API prices.
+bytes_per_token: 4.0
+teacher_usd_per_mtok_out: 3.00
+judge_usd_per_mtok_in: 0.15
+judge_usd_per_mtok_out: 0.60
+rm_usd_per_mtok: 0.20
+
+# Fully loaded engineer-day, for the build/run narrative.
+eng_usd_day: 900.0

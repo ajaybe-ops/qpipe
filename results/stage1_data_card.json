@@ -1,0 +1,158 @@
+{
+  "cluster_id_scheme": "min(doc_id) over the connected component; stable for a fixed corpus",
+  "config_hash": "2233a67189506cd4",
+  "created_unix": 1796548263,
+  "inputs": {
+    "bytes": 54314527,
+    "docs": 42052,
+    "path": "data\\web\\docs.jsonl",
+    "sha256": "4db0c47bc3b01526825264419cb895cb117aff29cb3645007b4fa1de1f6c0553"
+  },
+  "known_limitations": [
+    "Cluster ids are stable across shard order but not across corpus mutations.",
+    "Buckets above max_bucket_size are sampled, not exhaustively paired.",
+    "Boilerplate stripping is boundary-only and tuned for web chrome."
+  ],
+  "outputs": {
+    "bytes": 43850396,
+    "docs": 34076,
+    "path": null,
+    "sha256": null
+  },
+  "quality": {
+    "byte_reduction": 0.19265805260533708,
+    "config_hash": "2233a67189506cd4",
+    "dedup_rate": 0.18966993246456765,
+    "lsh_theory": {
+      "bands": 32,
+      "p_at_0.5": 0.8732112136229997,
+      "p_at_0.8": 0.9999999525011427,
+      "rows": 4,
+      "threshold": 0.42044820762685725
+    },
+    "max_cluster": 3
+  },
+  "schema_version": "qpipe.data_card/v1",
+  "seed": 20240501,
+  "stage": "stage1_dedup",
+  "stats": {
+    "boilerplate": {
+      "boundary_candidates": 101108,
+      "enabled": true,
+      "learned_lines": 7,
+      "template_lines": 0,
+      "template_threshold_docs": 842,
+      "threshold_docs": 421,
+      "top": [
+        [
+          "© <n> example corp. all rights reserved.",
+          14983
+        ],
+        [
+          "privacy policy | terms of service | accessibility | sitemap",
+          14983
+        ],
+        [
+          "home | products | solutions | pricing | docs | blog | contact",
+          14668
+        ],
+        [
+          "we use cookies to improve your experience. by continuing you agree to our cookie policy.",
+          14668
+        ],
+        [
+          "redistribution requires attribution and preservation of this notice.",
+          3351
+        ],
+        [
+          "license notice: this document is provided under the example open content license v<n>.<n>.",
+          1786
+        ],
+        [
+          "payment due within <n> days. thank you for your business.",
+          1120
+        ],
+        [
+          "item: widget qty: <n> unit price: <n>",
+          165
+        ]
+      ]
+    },
+    "boilerplate_chars_stripped": 4262606,
+    "bucket_hist": {
+      ">=4096": 0,
+      "[1,2)": 925383,
+      "[1024,4096)": 0,
+      "[128,256)": 0,
+      "[16,32)": 23,
+      "[2,4)": 109715,
+      "[256,1024)": 0,
+      "[32,64)": 4,
+      "[4,8)": 664,
+      "[64,128)": 2,
+      "[8,16)": 71
+    },
+    "byte_reduction": 0.19265805260533708,
+    "bytes_in": 54314527,
+    "bytes_kept": 43850396,
+    "candidate_pairs": 39298,
+    "cluster_hist": {
+      "1": 28101,
+      "2": 3974,
+      "3": 2001
+    },
+    "clusters": 34076,
+    "config_hash": "2233a67189506cd4",
+    "dedup_rate": 0.18966993246456765,
+    "docs_in": 42052,
+    "docs_kept": 34076,
+    "docs_with_boilerplate_stripped": 25015,
+    "exact_dups": 5991,
+    "exact_groups": 36061,
+    "exact_seconds": 0.15201070002513006,
+    "lsh_theory": {
+      "bands": 32,
+      "p_at_0.5": 0.8732112136229997,
+      "p_at_0.8": 0.9999999525011427,
+      "rows": 4,
+      "threshold": 0.42044820762685725
+    },
+    "max_cluster": 3,
+    "normalise_seconds": 17.979393799963873,
+    "pair_stats": {
+      "buckets": 1035862,
+      "capped_docs": 0,
+      "hot_bucket_keys": [],
+      "multi_buckets": 110479,
+      "raw_pairs": 142986,
+      "records": 1153952,
+      "skipped_buckets": 0,
+      "skipped_docs": 0,
+      "unique_pairs": 39298
+    },
+    "pairs_above_threshold": 1985,
+    "peak_rss_mb": 383.5,
+    "seconds": {
+      "estimate": 0.5253197999554686,
+      "lsh": 3.297658000024967,
+      "prepare": 18.131404499989003,
+      "signatures": 14.11764030001359,
+      "total": 38.014718499965966,
+      "unionfind": 0.008875499945133924
+    },
+    "signature_bytes": 36926464,
+    "signatures": 4615808,
+    "throughput_mb_s": 1.4287762514945002,
+    "transitive_closure": {
+      "clusters": 34076,
+      "dedup_rate": 0.18966993246456768,
+      "docs": 42052,
+      "max_cluster": 3,
+      "mean_cluster": 1.2340650311069374,
+      "merged_docs": 7976,
+      "p99_cluster": 3.0,
+      "singletons": 28101
+    },
+    "unique_content_groups": 36061
+  }
+}

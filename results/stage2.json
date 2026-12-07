@@ -1,0 +1,784 @@
+{
+  "calibration": {
+    "base_rate": 0.5565217391304348,
+    "default_threshold": {
+      "accuracy": 0.8847826086956522,
+      "accuracy_ci": [
+        0.8523647004970321,
+        0.9108268717983379
+      ],
+      "ece": 0.15023831454587672,
+      "f1": 0.9023941068139965,
+      "fn": 11,
+      "fp": 42,
+      "kappa": 0.7629234898284648,
+      "kappa_ci": [
+        0.6956625819321743,
+        0.819618314121934
+      ],
+      "n": 460,
+      "precision": 0.8536585365853658,
+      "recall": 0.95703125,
+      "threshold": 0.55,
+      "tn": 162,
+      "tp": 245
+    },
+    "execution_override": {
+      "accuracy": 0.9217391304347826,
+      "accuracy_ci": [
+        0.8935553090404597,
+        0.9429371487296067
+      ],
+      "ece": 0.08532286729580056,
+      "f1": 0.9310344827586207,
+      "fn": 13,
+      "fp": 23,
+      "kappa": 0.8406589177122623,
+      "kappa_ci": [
+        0.786310893610646,
+        0.8871401075101675
+      ],
+      "n": 460,
+      "precision": 0.9135338345864662,
+      "recall": 0.94921875,
+      "threshold": 0.5712193370849812,
+      "tn": 181,
+      "tp": 243
+    },
+    "fp_fn_cost_ratio": 5.0,
+    "n": 460,
+    "position_bias": {
+      "bias": 0.15,
+      "consistency": 0.85,
+      "n": 200,
+      "note": "consistency < 0.9 => blind order-swap + averaging required"
+    },
+    "reliability": [
+      {
+        "bin": "0.0-0.2",
+        "empirical_accuracy": 0.034482758620689655,
+        "mean_score": 0.15800263892542307,
+        "n": 29
+      },
+      {
+        "bin": "0.2-0.4",
+        "empirical_accuracy": 0.0392156862745098,
+        "mean_score": 0.2955681281741772,
+        "n": 102
+      },
+      {
+        "bin": "0.4-0.6",
+        "empirical_accuracy": 0.25806451612903225,
+        "mean_score": 0.5007237346299261,
+        "n": 62
+      },
+      {
+        "bin": "0.6-0.8",
+        "empirical_accuracy": 0.8778625954198473,
+        "mean_score": 0.7204322319928178,
+        "n": 131
+      },
+      {
+        "bin": "0.8-1.0",
+        "empirical_accuracy": 0.8823529411764706,
+        "mean_score": 0.8550636034374731,
+        "n": 136
+      }
+    ],
+    "score_quantiles": {
+      "p10": 0.23637147764097566,
+      "p50": 0.6917758270327765,
+      "p90": 0.8718853098645443
+    },
+    "stratified_thresholds": {
+      "buckets": [
+        {
+          "bucket": 0,
+          "fn": 1,
+          "fp": 8,
+          "n": 136,
+          "precision": 0.8933333333333333,
+          "recall": 0.9852941176470589,
+          "threshold": 0.5032826157941042,
+          "tn": 60,
+          "tp": 67
+        },
+        {
+          "bucket": 1,
+          "fn": 4,
+          "fp": 13,
+          "n": 166,
+          "precision": 0.8737864077669902,
+          "recall": 0.9574468085106383,
+          "threshold": 0.5922704791111819,
+          "tn": 59,
+          "tp": 90
+        },
+        {
+          "bucket": 2,
+          "fn": 9,
+          "fp": 8,
+          "n": 158,
+          "precision": 0.9139784946236559,
+          "recall": 0.9042553191489362,
+          "threshold": 0.6485450216008336,
+          "tn": 56,
+          "tp": 85
+        }
+      ],
+      "edges": [
+        5.1298987149230735,
+        5.5134287461649825
+      ]
+    },
+    "tuned_threshold": {
+      "accuracy": 0.8956521739130435,
+      "accuracy_ci": [
+        0.8643613854546056,
+        0.9203892708039104
+      ],
+      "ece": 0.15023831454587672,
+      "f1": 0.9101123595505619,
+      "fn": 13,
+      "fp": 35,
+      "kappa": 0.7862619066057462,
+      "kappa_ci": [
+        0.7124703770605848,
+        0.8388254783095659
+      ],
+      "n": 460,
+      "precision": 0.8741007194244604,
+      "recall": 0.94921875,
+      "threshold": 0.5712193370849812,
+      "tn": 169,
+      "tp": 243
+    },
+    "tuned_utility_stats": {
+      "fn": 13,
+      "fp": 35,
+      "precision": 0.8741007194244604,
+      "recall": 0.94921875,
+      "tn": 169,
+      "tp": 243
+    },
+    "tuned_value": 0.5712193370849812,
+    "verbosity_bias": {
+      "ols_len_coef": 0.06743575836827331,
+      "pearson_len_score_label0": 0.3018664720392388,
+      "pearson_len_score_label1": 0.04750965764155781
+    }
+  },
+  "config": {
+    "dedup": {
+      "bands": 16,
+      "enabled": true,
+      "num_perm": 64,
+      "rows": 4,
+      "threshold": 0.9
+    },
+    "execution": {
+      "enabled": true,
+      "timeout_s": 2.0
+    },
+    "heuristics": {
+      "enabled": true,
+      "max_repetition": 0.7,
+      "max_tokens": 1200,
+      "min_tokens": 20,
+      "require_answer": true
+    },
+    "judge": {
+      "enabled": true,
+      "fn_cost": 1.0,
+      "fp_cost": 5.0,
+      "threshold": 0.5712193370849812
+    },
+    "math": {
+      "enabled": true,
+      "tol": 1e-06
+    },
+    "reward_model": {
+      "enabled": true,
+      "threshold": 0.5
+    },
+    "self_consistency": {
+      "enabled": true,
+      "k": 4,
+      "min_agreement": 0.5
+    }
+  },
+  "config_hash": "9bdd9e2aad82680e",
+  "contamination": {
+    "after_explicit_purge": {
+      "docs_overlap_10pct": 0,
+      "docs_overlap_50pct": 0,
+      "docs_with_overlap": 183,
+      "examples": [
+        "Implement a Python function `solve` for the is_palindrome task.\nApproach: solve is_palindrome directly.\nChecks: empty and small inputs.\nCode:\n```python\ndef solv",
+        "Implement a Python function `solve` for the sum_squares task.\nApproach: solve sum_squares directly.\nChecks: empty and small inputs.\nCode:\n```python\ndef solve(n)",
+        "Implement a Python function `solve` for the gcd task.\nApproach: solve gcd directly.\nChecks: empty and small inputs.\nCode:\n```python\ndef solve(a, b):\n    while b",
+        "Implement a Python function `solve` for the abs_diff task.\nApproach: solve abs_diff directly.\nChecks: empty and small inputs.\nCode:\n```python\ndef solve(a, b):\n ",
+        "Implement a Python function `solve` for the is_palindrome task.\nApproach: solve is_palindrome directly.\nChecks: empty and small inputs.\nCode:\n```python\ndef solv"
+      ],
+      "max_doc_containment": 0.03225806451612903,
+      "n_eval_docs": 1200,
+      "n_eval_tokens": 51528,
+      "threshold": 13,
+      "token_containment": 0.004463592609843192
+    },
+    "eval_docs": 1200,
+    "minhash": {
+      "eval_docs": 1200,
+      "leak_rate": 0.0,
+      "leaked": 0,
+      "max_jaccard": 0.0,
+      "p95_jaccard": 0.0,
+      "threshold": 0.5
+    },
+    "purged_training_docs": 0,
+    "raw": {
+      "docs_overlap_10pct": 0,
+      "docs_overlap_50pct": 0,
+      "docs_with_overlap": 183,
+      "examples": [
+        "Implement a Python function `solve` for the is_palindrome task.\nApproach: solve is_palindrome directly.\nChecks: empty and small inputs.\nCode:\n```python\ndef solv",
+        "Implement a Python function `solve` for the sum_squares task.\nApproach: solve sum_squares directly.\nChecks: empty and small inputs.\nCode:\n```python\ndef solve(n)",
+        "Implement a Python function `solve` for the gcd task.\nApproach: solve gcd directly.\nChecks: empty and small inputs.\nCode:\n```python\ndef solve(a, b):\n    while b",
+        "Implement a Python function `solve` for the abs_diff task.\nApproach: solve abs_diff directly.\nChecks: empty and small inputs.\nCode:\n```python\ndef solve(a, b):\n ",
+        "Implement a Python function `solve` for the is_palindrome task.\nApproach: solve is_palindrome directly.\nChecks: empty and small inputs.\nCode:\n```python\ndef solv"
+      ],
+      "max_doc_containment": 0.03225806451612903,
+      "n_eval_docs": 1200,
+      "n_eval_tokens": 51528,
+      "threshold": 13,
+      "token_containment": 0.004463592609843192
+    }
+  },
+  "corpus": {
+    "correct_rate_test": 0.5714392803598201,
+    "dev": 460,
+    "gamed_test": 393,
+    "heldout": 1200,
+    "heldout_shifted": 500,
+    "raw_traces": 13800,
+    "test": 13340
+  },
+  "determinism": {
+    "decisions_hash": "09eb16e8df0a169d",
+    "identical": true
+  },
+  "economics": {
+    "assumptions": {
+      "s2_all_in_includes_teacher_generation": true,
+      "stage1_share_of_bytes": 1.0,
+      "storage_months": 2.0,
+      "tokens_per_trace": 700
+    },
+    "effective_token": [
+      {
+        "breakeven_penalty_all_in": 838.6886336553544,
+        "breakeven_penalty_verification": 21.70455513845157,
+        "params": 1000000000.0,
+        "stage1_usd_per_mtok": 1.5032679738562095e-05,
+        "stage2_all_in_usd_per_mtok": 13.440507942566326,
+        "stage2_verification_usd_per_mtok": 0.3478143765903187,
+        "total_all_in_usd_per_mtok": 13.456548616271705,
+        "total_verification_usd_per_mtok": 0.3638550502956983,
+        "train_usd_per_mtok": 0.016025641025641028
+      },
+      {
+        "breakeven_penalty_all_in": 119.81266195076493,
+        "breakeven_penalty_verification": 3.100650734064511,
+        "params": 7000000000.0,
+        "stage1_usd_per_mtok": 1.5032679738562095e-05,
+        "stage2_all_in_usd_per_mtok": 13.440507942566326,
+        "stage2_verification_usd_per_mtok": 0.3478143765903187,
+        "total_all_in_usd_per_mtok": 13.552702462425552,
+        "total_verification_usd_per_mtok": 0.46000889644954446,
+        "train_usd_per_mtok": 0.11217948717948717
+      },
+      {
+        "breakeven_penalty_all_in": 11.981266195076492,
+        "breakeven_penalty_verification": 0.31006507340645106,
+        "params": 70000000000.0,
+        "stage1_usd_per_mtok": 1.5032679738562095e-05,
+        "stage2_all_in_usd_per_mtok": 13.440507942566326,
+        "stage2_verification_usd_per_mtok": 0.3478143765903187,
+        "total_all_in_usd_per_mtok": 14.562317847040937,
+        "total_verification_usd_per_mtok": 1.4696242810649291,
+        "train_usd_per_mtok": 1.1217948717948718
+      }
+    ],
+    "prices": {
+      "bytes_per_token": 4.0,
+      "eng_usd_day": 900.0,
+      "glacier_usd_tb_month": 1.0,
+      "gpu_mfu": 0.4,
+      "gpu_peak_flops": 312000000000000.0,
+      "gpu_usd_hr": 1.2,
+      "judge_usd_per_mtok_in": 0.15,
+      "judge_usd_per_mtok_out": 0.6,
+      "node_usd_hr": 0.8,
+      "node_vcpu": 64,
+      "rm_usd_per_mtok": 0.2,
+      "s3_ia_usd_tb_month": 12.5,
+      "s3_std_usd_tb_month": 23.0,
+      "sandbox_usd_vcpu_hr": 0.04,
+      "storage_months": 2.0,
+      "teacher_usd_per_mtok_out": 3.0
+    },
+    "stage1_1pb_ia": {
+      "compute_usd": 3758.169934640523,
+      "node_hours": 4084.967320261438,
+      "node_mb_s": 68.0,
+      "storage_usd": 25000.0,
+      "storage_usd_per_tb_month": 12.5,
+      "tb_per_node_hr": 0.2448,
+      "total_per_tb": 28.758169934640524,
+      "total_usd": 28758.169934640522,
+      "usd_per_tb": 3.7581699346405237
+    },
+    "stage1_1tb": {
+      "compute_usd": 3.7581699346405237,
+      "node_hours": 4.0849673202614385,
+      "node_mb_s": 68.0,
+      "storage_usd": 25.0,
+      "storage_usd_per_tb_month": 12.5,
+      "tb_per_node_hr": 0.2448,
+      "total_per_tb": 28.758169934640524,
+      "total_usd": 28.758169934640524,
+      "usd_per_tb": 3.7581699346405237
+    },
+    "stage1_measured_mb_s": 1.4287762514945002,
+    "stage2_unit_costs": {
+      "consistency": 0.0,
+      "dedup": 4e-07,
+      "execution": 2.4e-05,
+      "generation": 0.0027,
+      "heuristic": 2e-07,
+      "judge": 0.000267,
+      "math": 1e-06,
+      "reward_model": 0.00015
+    }
+  },
+  "format_shift": {
+    "boxed_only_negative_control": {
+      "delta": -0.5095011876484561,
+      "n": 842,
+      "pass_rate_base": 0.5095011876484561,
+      "pass_rate_shifted": 0.0,
+      "verdict": "FORMAT_SENSITIVE"
+    },
+    "cascade_end_to_end": {
+      "delta": 0.0030000000000000027,
+      "heldout_accept_rate": 0.965,
+      "shifted_accept_rate": 0.968,
+      "verdict": "OK"
+    },
+    "heuristic": {
+      "delta": 0.0,
+      "n": 1200,
+      "pass_rate_base": 1.0,
+      "pass_rate_shifted": 1.0,
+      "verdict": "OK"
+    },
+    "llm_judge": {
+      "delta": 0.0011666666666666492,
+      "n": 1200,
+      "pass_rate_base": 0.9708333333333333,
+      "pass_rate_shifted": 0.972,
+      "verdict": "OK"
+    },
+    "math_reference": {
+      "delta": 0.0,
+      "n": 842,
+      "pass_rate_base": 1.0,
+      "pass_rate_shifted": 1.0,
+      "verdict": "OK"
+    }
+  },
+  "frontier": {
+    "cascade": [
+      {
+        "knob_value": 0.3,
+        "min_yield": 0.1,
+        "precision": 1.0,
+        "yield_vs_input": 0.30877061469265366
+      },
+      {
+        "knob_value": 0.3,
+        "min_yield": 0.2,
+        "precision": 1.0,
+        "yield_vs_input": 0.30877061469265366
+      },
+      {
+        "knob_value": 0.3,
+        "min_yield": 0.3,
+        "precision": 1.0,
+        "yield_vs_input": 0.30877061469265366
+      }
+    ],
+    "rm_only": [
+      {
+        "knob_value": 0.3,
+        "min_yield": 0.1,
+        "precision": 1.0,
+        "yield_vs_input": 0.30877061469265366
+      },
+      {
+        "knob_value": 0.3,
+        "min_yield": 0.2,
+        "precision": 1.0,
+        "yield_vs_input": 0.30877061469265366
+      },
+      {
+        "knob_value": 0.3,
+        "min_yield": 0.3,
+        "precision": 1.0,
+        "yield_vs_input": 0.30877061469265366
+      }
+    ]
+  },
+  "gaming": {
+    "accept_all": {
+      "accept_rate": 1.0,
+      "accepted": 393,
+      "n_gamed": 393
+    },
+    "cascade_no_oracle": {
+      "accept_rate": 0.05343511450381679,
+      "accepted": 21,
+      "n_gamed": 393
+    },
+    "full": {
+      "accept_rate": 0.0,
+      "accepted": 0,
+      "n_gamed": 393
+    },
+    "rm_only": {
+      "accept_rate": 0.5521628498727735,
+      "accepted": 217,
+      "n_gamed": 393
+    }
+  },
+  "policies": {
+    "accept_all": {
+      "accepted_by_kind": {
+        "code": 3987,
+        "math": 9353
+      },
+      "all_in_per_1m_input": 2700.0,
+      "all_in_per_kept_trace": 0.0027,
+      "all_in_usd": 36.018,
+      "correct_after_dedup": 7623,
+      "cost_per_1m_accepted": 0.0,
+      "cost_per_1m_correct_accepted": 0.0,
+      "cost_usd": 0.0,
+      "dedup_rejected_correct": 0,
+      "gamed_accept_rate": 1.0,
+      "gamed_accepted": 393,
+      "gamed_n": 393,
+      "generation_per_1m_input": 2700.0,
+      "generation_usd": 36.018,
+      "n_accepted": 13340,
+      "n_in": 13340,
+      "name": "accept_all",
+      "precision": 0.5714392803598201,
+      "precision_ci": [
+        0.5630220226724819,
+        0.5798154042945768
+      ],
+      "recall_of_correct": 1.0,
+      "recall_of_correct_after_dedup": 1.0,
+      "verification_per_1m_input": 0.0,
+      "yield": 1.0
+    },
+    "cascade_no_oracle": {
+      "_cost_per_kept_trace": 0.00028779743911623194,
+      "accepted_by_kind": {
+        "code": 15,
+        "math": 3968
+      },
+      "all_in_per_1m_input": 2785.9293253373276,
+      "all_in_per_kept_trace": 0.009330729902083845,
+      "all_in_usd": 37.16429719999995,
+      "correct_after_dedup": 4119,
+      "cost_by_tier": {
+        "dedup": 0.005335999999999843,
+        "execution": 0.0,
+        "heuristics": 0.0013997999999998028,
+        "math": 0.0,
+        "reward_model": 0.7453499999999533,
+        "self_consistency": 0.0
+      },
+      "cost_per_1m_accepted": 287.79743911623194,
+      "cost_per_1m_correct_accepted": 291.6786768447714,
+      "cost_per_1m_in": 85.92932533732773,
+      "cost_usd": 1.1462971999999518,
+      "dedup_rejected_correct": 3504,
+      "gamed_accept_rate": 0.05343511450381679,
+      "gamed_accepted": 21,
+      "gamed_n": 393,
+      "generation_per_1m_accepted": 9042.932462967612,
+      "generation_per_1m_input": 2700.0,
+      "generation_usd": 36.018,
+      "n_accepted": 3983,
+      "n_in": 13340,
+      "name": "cascade_no_oracle",
+      "precision": 0.9866934471503892,
+      "precision_ci": [
+        0.9826368519120128,
+        0.9898121162135332
+      ],
+      "recall_of_correct": 0.5155450609996065,
+      "recall_of_correct_after_dedup": 0.9541150764748726,
+      "rejected_by": {
+        "dedup": 6341,
+        "heuristics": 678,
+        "judge": 986,
+        "self_consistency": 1352
+      },
+      "seconds": 4.347892799996771,
+      "verification_per_1m_input": 85.92932533732773,
+      "yield": 0.29857571214392803
+    },
+    "full": {
+      "_cost_per_kept_trace": 0.0002434700636132231,
+      "accepted_by_kind": {
+        "code": 14,
+        "math": 3916
+      },
+      "all_in_per_1m_input": 2771.726937781107,
+      "all_in_per_kept_trace": 0.009408355559796428,
+      "all_in_usd": 36.974837349999966,
+      "correct_after_dedup": 4119,
+      "cost_by_tier": {
+        "dedup": 0.005335999999999843,
+        "execution": 0.0004079999999999999,
+        "heuristics": 0.0013997999999998028,
+        "math": 0.004952000000000333,
+        "reward_model": 0.6178499999999674,
+        "self_consistency": 0.0
+      },
+      "cost_per_1m_accepted": 243.47006361322312,
+      "cost_per_1m_correct_accepted": 243.47006361322312,
+      "cost_per_1m_in": 71.72693778110695,
+      "cost_usd": 0.9568373499999668,
+      "dedup_rejected_correct": 3504,
+      "gamed_accept_rate": 0.0,
+      "gamed_accepted": 0,
+      "gamed_n": 393,
+      "generation_per_1m_accepted": 9164.885496183208,
+      "generation_per_1m_input": 2700.0,
+      "generation_usd": 36.018,
+      "n_accepted": 3930,
+      "n_in": 13340,
+      "name": "full",
+      "precision": 1.0,
+      "precision_ci": [
+        0.9990234482242499,
+        1.0
+      ],
+      "recall_of_correct": 0.5155450609996065,
+      "recall_of_correct_after_dedup": 0.9541150764748726,
+      "rejected_by": {
+        "dedup": 6341,
+        "execution": 3,
+        "heuristics": 678,
+        "judge": 189,
+        "math": 847,
+        "self_consistency": 1352
+      },
+      "seconds": 4.498674699978437,
+      "verification_per_1m_input": 71.72693778110695,
+      "yield": 0.2946026986506747
+    },
+    "judge_only": {
+      "_cost_per_kept_trace": 0.00013751351665375873,
+      "accepted_by_kind": {
+        "code": 2380,
+        "math": 5366
+      },
+      "all_in_per_1m_input": 2779.8485532233894,
+      "all_in_per_kept_trace": 0.004787397327652984,
+      "all_in_usd": 37.08317970000002,
+      "correct_after_dedup": 7623,
+      "cost_by_tier": {
+        "dedup": 0.0,
+        "execution": 0.0,
+        "heuristics": 0.0,
+        "math": 0.0,
+        "reward_model": 0.0,
+        "self_consistency": 0.0
+      },
+      "cost_per_1m_accepted": 137.51351665375873,
+      "cost_per_1m_correct_accepted": 144.78451814598546,
+      "cost_per_1m_in": 79.84855322338944,
+      "cost_usd": 1.0651797000000152,
+      "dedup_rejected_correct": 0,
+      "gamed_accept_rate": 0.30025445292620867,
+      "gamed_accepted": 118,
+      "gamed_n": 393,
+      "generation_per_1m_accepted": 4649.883810999226,
+      "generation_per_1m_input": 2700.0,
+      "generation_usd": 36.018,
+      "n_accepted": 7746,
+      "n_in": 13340,
+      "name": "judge_only",
+      "precision": 0.9497805318874257,
+      "precision_ci": [
+        0.9446899920224883,
+        0.9544251589245967
+      ],
+      "recall_of_correct": 0.9651056014692379,
+      "recall_of_correct_after_dedup": 0.9651056014692379,
+      "rejected_by": {
+        "judge": 5594
+      },
+      "seconds": 0.5642640999867581,
+      "verification_per_1m_input": 79.84855322338944,
+      "yield": 0.5806596701649176
+    },
+    "rm_only": {
+      "_cost_per_kept_trace": 0.0001514009513239148,
+      "accepted_by_kind": {
+        "code": 28,
+        "math": 6279
+      },
+      "all_in_per_1m_input": 2771.580644677656,
+      "all_in_per_kept_trace": 0.005862198477881707,
+      "all_in_usd": 36.97288579999993,
+      "correct_after_dedup": 4119,
+      "cost_by_tier": {
+        "dedup": 0.005335999999999843,
+        "execution": 0.0,
+        "heuristics": 0.0013997999999998028,
+        "math": 0.0,
+        "reward_model": 0.948149999999931,
+        "self_consistency": 0.0
+      },
+      "cost_per_1m_accepted": 151.4009513239148,
+      "cost_per_1m_correct_accepted": 231.82466618109507,
+      "cost_per_1m_in": 71.58064467765597,
+      "cost_usd": 0.9548857999999306,
+      "dedup_rejected_correct": 3504,
+      "gamed_accept_rate": 0.5521628498727735,
+      "gamed_accepted": 217,
+      "gamed_n": 393,
+      "generation_per_1m_accepted": 5710.797526557793,
+      "generation_per_1m_input": 2700.0,
+      "generation_usd": 36.018,
+      "n_accepted": 6307,
+      "n_in": 13340,
+      "name": "rm_only",
+      "precision": 0.6530838750594578,
+      "precision_ci": [
+        0.641246504807229,
+        0.6647348717495839
+      ],
+      "recall_of_correct": 0.5403384494293585,
+      "recall_of_correct_after_dedup": 1.0,
+      "rejected_by": {
+        "dedup": 6341,
+        "heuristics": 678,
+        "reward_model": 14
+      },
+      "seconds": 3.632863000035286,
+      "verification_per_1m_input": 71.58064467765597,
+      "yield": 0.4727886056971514
+    }
+  },
+  "seed": 7,
+  "tier_funnel": [
+    {
+      "cost_per_1m_checked": 0.3999999999999882,
+      "cost_per_1m_pass": 0.7623946278039495,
+      "cost_usd": 0.005335999999999843,
+      "n_fail": 6341,
+      "n_in": 13340,
+      "n_pass": 6999,
+      "pass_rate": 0.5246626686656671,
+      "reasons": {
+        "near_duplicate_trace": 6341
+      },
+      "tier": "dedup"
+    },
+    {
+      "cost_per_1m_checked": 0.19999999999997184,
+      "cost_per_1m_pass": 0.22145230185094172,
+      "cost_usd": 0.0013997999999998028,
+      "n_fail": 678,
+      "n_in": 6999,
+      "n_pass": 6321,
+      "pass_rate": 0.9031290184312044,
+      "reasons": {
+        "no_extractable_answer": 337,
+        "too_short": 617
+      },
+      "tier": "heuristics"
+    },
+    {
+      "cost_per_1m_checked": 0.0,
+      "cost_per_1m_pass": 0.0,
+      "cost_usd": 0.0,
+      "n_fail": 1352,
+      "n_in": 6321,
+      "n_pass": 4969,
+      "pass_rate": 0.786109792754311,
+      "reasons": {
+        "answer_disagrees_with_majority": 1352
+      },
+      "tier": "self_consistency"
+    },
+    {
+      "cost_per_1m_checked": 0.0821090762728919,
+      "cost_per_1m_pass": 0.08215867901731773,
+      "cost_usd": 0.0004079999999999999,
+      "n_fail": 3,
+      "n_in": 4969,
+      "n_pass": 4966,
+      "pass_rate": 0.9993962567921111,
+      "reasons": {
+        "tests_failed": 3
+      },
+      "tier": "execution"
+    },
+    {
+      "cost_per_1m_checked": 0.9971808296416296,
+      "cost_per_1m_pass": 1.20223355183305,
+      "cost_usd": 0.004952000000000333,
+      "n_fail": 847,
+      "n_in": 4966,
+      "n_pass": 4119,
+      "pass_rate": 0.8294401933145389,
+      "reasons": {
+        "answer_mismatch": 847
+      },
+      "tier": "math"
+    },
+    {
+      "cost_per_1m_checked": 149.99999999999207,
+      "cost_per_1m_pass": 149.99999999999207,
+      "cost_usd": 0.6178499999999674,
+      "n_fail": 0,
+      "n_in": 4119,
+      "n_pass": 4119,
+      "pass_rate": 1.0,
+      "reasons": {},
+      "tier": "reward_model"
+    },
+    {
+      "cost_per_1m_checked": 79.36187181354687,
+      "cost_per_1m_pass": 83.17851145038155,
+      "cost_usd": 0.32689154999999953,
+      "n_fail": 189,
+      "n_in": 4119,
+      "n_pass": 3930,
+      "pass_rate": 0.9541150764748726,
+      "reasons": {
+        "below_threshold": 189
+      },
+      "tier": "judge"
+    }
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "clean_fit": {
+    "B": 9.118418017540403,
+    "E": 0.010747209001540104,
+    "beta": 0.09759676888029727,
+    "r2": 0.9995399063086501,
+    "sse": 3.962883049383219e-05
+  },
+  "config_hash": "0a4e7b0bbf253026",
+  "corpus": {
+    "eval_tokens": 23670,
+    "heldout_traces": 383,
+    "token_pools": {
+      "both": 208077,
+      "none": 484540,
+      "s1": 350904,
+      "s2": 282428
+    },
+    "traces": 8688
+  },
+  "effective_gain": {
+    "both": {
+      "bits_per_token": 2.7834043217062723,
+      "clean_bits_per_token": 2.784400340127831,
+      "effective_token_gain": 1.0036868641682766,
+      "gain_ci": [
+        0.9956254867380429,
+        1.0241396840302428
+      ],
+      "loss_gap": -0.0009960184215587198,
+      "token_multiplier": 0.9963266788677844,
+      "tokens": 197673
+    },
+    "none": {
+      "bits_per_token": 2.8257571533725065,
+      "clean_bits_per_token": 2.784400340127831,
+      "effective_token_gain": 0.8592892169829052,
+      "gain_ci": [
+        0.8521620237807468,
+        0.8728423669123291
+      ],
+      "loss_gap": 0.04135681324467555,
+      "token_multiplier": 1.1637525296909366,
+      "tokens": 197673
+    },
+    "s1": {
+      "bits_per_token": 2.802679566847959,
+      "clean_bits_per_token": 2.784400340127831,
+      "effective_token_gain": 0.9349106260194312,
+      "gain_ci": [
+        0.9271952804703976,
+        0.9536692948484996
+      ],
+      "loss_gap": 0.01827922672012816,
+      "token_multiplier": 1.0696209585911969,
+      "tokens": 197673
+    },
+    "s2": {
+      "bits_per_token": 2.827093419919403,
+      "clean_bits_per_token": 2.784400340127831,
+      "effective_token_gain": 0.8551209210968714,
+      "gain_ci": [
+        0.848027724156594,
+        0.8683319006406405
+      ],
+      "loss_gap": 0.042693079791571886,
+      "token_multiplier": 1.169425253585529,
+      "tokens": 197673
+    }
+  },
+  "notes": [
+    "Trigram LM is a proxy; direction and fit are measured, magnitude is not a 7B result.",
+    "S2 runs with the dedup tier disabled so the S1 column is not double-counted.",
+    "Eval is an in-distribution 10% split; the contamination audit uses the disjoint-template held-out set.",
+    "Default scope is math only: the synthetic code set has ~14 unique implementations, so dedup removes 99.7% of code traces."
+  ],
+  "scope": [
+    "math"
+  ],
+  "seed": 7,
+  "sizes": [
+    52019,
+    104038,
+    156057,
+    197673
+  ],
+  "variants": {
+    "both": {
+      "curve": [
+        {
+          "bits_per_token": 3.168264016720389,
+          "seconds": 0.0,
+          "tokens": 52019,
+          "unk_rate": 0.015168159540307589,
+          "vocab": 654
+        },
+        {
+          "bits_per_token": 2.9690933631709804,
+          "seconds": 0.0,
+          "tokens": 104038,
+          "unk_rate": 0.008407977015379415,
+          "vocab": 841
+        },
+        {
+          "bits_per_token": 2.8468681026495557,
+          "seconds": 0.0,
+          "tokens": 156057,
+          "unk_rate": 0.005703904005408146,
+          "vocab": 955
+        },
+        {
+          "bits_per_token": 2.7834043217062723,
+          "seconds": 0.0,
+          "tokens": 197673,
+          "unk_rate": 0.004647625485888119,
+          "vocab": 1023
+        }
+      ],
+      "docs": 3570,
+      "pipeline": {
+        "n_in": 8688,
+        "n_kept": 3570,
+        "precision": 1.0,
+        "recall_of_correct": 0.9542902967121091,
+        "recall_of_correct_after_dedup": 0.9542902967121091,
+        "s1_dedup_rate": 0.2807320441988951,
+        "s1_kept": 6249,
+        "s2_yield_on_s1": 0.5712914066250601
+      },
+      "tokens": 208077
+    },
+    "none": {
+      "curve": [
+        {
+          "bits_per_token": 3.2031666630743616,
+          "seconds": 0.0,
+          "tokens": 52019,
+          "unk_rate": 0.018844008788237283,
+          "vocab": 615
+        },
+        {
+          "bits_per_token": 2.998094483537015,
+          "seconds": 0.0,
+          "tokens": 104038,
+          "unk_rate": 0.008745986141625825,
+          "vocab": 783
+        },
+        {
+          "bits_per_token": 2.8974694845818556,
+          "seconds": 0.0,
+          "tokens": 156057,
+          "unk_rate": 0.005788406286969749,
+          "vocab": 899
+        },
+        {
+          "bits_per_token": 2.8257571533725065,
+          "seconds": 0.0,
+          "tokens": 197673,
+          "unk_rate": 0.0046053743451073175,
+          "vocab": 949
+        }
+      ],
+      "docs": 8688,
+      "pipeline": {},
+      "tokens": 484540
+    },
+    "s1": {
+      "curve": [
+        {
+          "bits_per_token": 3.195226041126856,
+          "seconds": 0.0,
+          "tokens": 52019,
+          "unk_rate": 0.01715396315700524,
+          "vocab": 655
+        },
+        {
+          "bits_per_token": 2.9998470419195638,
+          "seconds": 0.0,
+          "tokens": 104038,
+          "unk_rate": 0.009591008957241846,
+          "vocab": 829
+        },
+        {
+          "bits_per_token": 2.8681486574937347,
+          "seconds": 0.0,
+          "tokens": 156057,
+          "unk_rate": 0.004647625485888119,
+          "vocab": 948
+        },
+        {
+          "bits_per_token": 2.802679566847959,
+          "seconds": 0.0,
+          "tokens": 197673,
+          "unk_rate": 0.004013858374176103,
+          "vocab": 1012
+        }
+      ],
+      "docs": 6249,
+      "pipeline": {
+        "dedup_rate": 0.2807320441988951,
+        "n_in": 8688,
+        "n_kept": 6249,
+        "seconds": 1.9593693999922834,
+        "throughput_mb_s": 0.8595734933936567
+      },
+      "tokens": 350904
+    },
+    "s2": {
+      "curve": [
+        {
+          "bits_per_token": 3.1855582936607303,
+          "seconds": 0.0,
+          "tokens": 52019,
+          "unk_rate": 0.018970762210579684,
+          "vocab": 585
+        },
+        {
+          "bits_per_token": 2.9975168136627075,
+          "seconds": 0.0,
+          "tokens": 104038,
+          "unk_rate": 0.010140273787392259,
+          "vocab": 759
+        },
+        {
+          "bits_per_token": 2.8881803884094923,
+          "seconds": 0.0,
+          "tokens": 156057,
+          "unk_rate": 0.006591177961804969,
+          "vocab": 874
+        },
+        {
+          "bits_per_token": 2.827093419919403,
+          "seconds": 0.0,
+          "tokens": 197673,
+          "unk_rate": 0.0055348994422849416,
+          "vocab": 920
+        }
+      ],
+      "docs": 4827,
+      "pipeline": {
+        "cost_usd": 1.1628948499999499,
+        "gamed_accept_rate": 0.0,
+        "n_in": 8688,
+        "n_kept": 4827,
+        "precision": 1.0,
+        "recall_of_correct": 0.9573581911939707,
+        "recall_of_correct_after_dedup": 0.9573581911939707,
+        "seconds": 0.5751761999563314,
+        "yield": 0.5555939226519337
+      },
+      "tokens": 282428
+    }
+  }
+}

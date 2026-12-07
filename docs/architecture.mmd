@@ -1,0 +1,64 @@
+%% QPIPE: two-stage data quality pipeline for LLM pretraining / SFT data.
+%% Solid arrows = data path. Dotted arrows = metadata, manifests, alerts.
+flowchart LR
+  subgraph ING["Ingest (1 PB)"]
+    A1["Raw shards<br/>JSONL / Parquet<br/>S3, 1 PB"]
+    A2["Manifest +<br/>content hashes"]
+  end
+
+  subgraph S1["Stage 1 - dedup (Spark / Ray)"]
+    B1["Normalise<br/>NFKC, whitespace"]
+    B2["Exact hash<br/>blake2b-64"]
+    B3["Boilerplate<br/>learn + strip/mask"]
+    B4["MinHash<br/>128 perms, seeded"]
+    B5["LSH banding<br/>32 x 4"]
+    B6["Candidate pairs<br/>bucket cap 256"]
+    B7["MinHash estimate<br/>+ numeric guard"]
+    B8["Two-phase<br/>connected components"]
+    B9["Representative<br/>selection"]
+  end
+
+  subgraph S2["Stage 2 - verifier cascade (traces / SFT)"]
+    C0["Trace input"]
+    C1["Tier 0: exact +<br/>near-dup traces"]
+    C2["Tier 1: structural<br/>heuristics"]
+    C3["Tier 2: k-sample<br/>self-consistency"]
+    C4["Tier 3: execution<br/>sandbox / CAS"]
+    C4B["Tier 4: math<br/>reference check"]
+    C5["Tier 5: reward<br/>model"]
+    C6["Tier 6: LLM judge<br/>rubric + order swap"]
+    C7["Accept / reject<br/>+ reason code"]
+  end
+
+  subgraph GOV["Governance"]
+    D1["Data card<br/>per shard"]
+    D2["Append-only<br/>registry"]
+    D3["Contamination<br/>audit"]
+    D4["Drift / gaming<br/>monitors"]
+    D5["Rollback by<br/>manifest pointer"]
+  end
+
+  subgraph OUT["Outputs"]
+    E1["Deduped corpus<br/>~81% bytes"]
+    E2["Verified traces<br/>yield / precision"]
+    E3["Training manifest"]
+  end
+
+  A1 --> B1 --> B2 --> B3 --> B4 --> B5 --> B6 --> B7 --> B8 --> B9 --> E1
+  A2 -.-> D2
+  C0 --> C1 --> C2 --> C3 --> C4 --> C4B --> C5 --> C6 --> C7 --> E2
+  E1 --> E3
+  E2 --> E3
+  B9 -.-> D1
+  C7 -.-> D1
+  D1 --> D2
+  D2 -.-> E3
+  D3 -.-> E3
+  D4 -.-> C6
+  D5 -.-> E3
+
+  %% Sharding / scale notes
+  B5 -.->|"salt hot bands"| B6
+  B8 -.->|"phase 1: local roots<br/>phase 2: global roots"| B9
+  C4 -.->|"gVisor / Firecracker<br/>no network, 2 vCPU, 512 MB"| C4B
+  C6 -.->|"calibrated on dev:<br/>kappa + bootstrap CI"| C7

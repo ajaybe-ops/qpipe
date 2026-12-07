@@ -1,0 +1,39 @@
+# Stage 2: verifier cascade. Keys must exist in qpipe.cascade.DEFAULT_STAGE2.
+heuristics:
+  enabled: true
+  min_tokens: 20
+  max_tokens: 1200
+  max_repetition: 0.70
+  require_answer: true
+
+dedup:
+  enabled: true
+  threshold: 0.90
+  num_perm: 64
+  bands: 16
+  rows: 4
+
+self_consistency:
+  enabled: true
+  k: 4
+  min_agreement: 0.50
+
+execution:
+  enabled: true
+  timeout_s: 2.0
+
+math:
+  enabled: true
+  tol: 0.000001
+
+reward_model:
+  enabled: true
+  threshold: 0.50
+
+judge:
+  enabled: true
+  # Fitted on the dev set against human labels; utility-tuned at FP:FN = 5:1.
+  # Re-fit when the judge model or the label mix changes.
+  threshold: 0.57
+  fp_cost: 5.0
+  fn_cost: 1.0

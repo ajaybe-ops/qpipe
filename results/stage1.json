@@ -1,0 +1,580 @@
+{
+  "ablations": [
+    {
+      "dedup_rate": 0.18700000000000006,
+      "docs_with_boilerplate_stripped": 4755,
+      "f1": 0.7684384013185003,
+      "hard_negative_merge": 0.0,
+      "precision": 1.0,
+      "recall": 0.62395449983272,
+      "seconds": 7.014454799995292,
+      "template_overmerge": 0.0,
+      "throughput_mb_s": 1.4649817211191294,
+      "variant": "word_5_default"
+    },
+    {
+      "dedup_rate": 0.24462499999999998,
+      "docs_with_boilerplate_stripped": 0,
+      "f1": 0.8752587017873942,
+      "hard_negative_merge": 0.0,
+      "precision": 1.0,
+      "recall": 0.7781866845098695,
+      "seconds": 4.573000899981707,
+      "template_overmerge": 0.0,
+      "throughput_mb_s": 2.248601005598915,
+      "variant": "no_boilerplate"
+    },
+    {
+      "dedup_rate": 0.18700000000000006,
+      "docs_with_boilerplate_stripped": 4755,
+      "f1": 0.7684384013185003,
+      "hard_negative_merge": 0.0,
+      "precision": 1.0,
+      "recall": 0.62395449983272,
+      "seconds": 6.27906669996446,
+      "template_overmerge": 0.0,
+      "throughput_mb_s": 1.634833335044931,
+      "variant": "no_template_mask"
+    },
+    {
+      "dedup_rate": 0.22687500000000005,
+      "docs_with_boilerplate_stripped": 4755,
+      "f1": 0.7199382358618028,
+      "hard_negative_merge": 0.8015075376884422,
+      "precision": 0.8508211678832117,
+      "recall": 0.62395449983272,
+      "seconds": 7.151184899965301,
+      "template_overmerge": 0.0,
+      "throughput_mb_s": 1.4347619621522198,
+      "variant": "no_numeric_guard"
+    },
+    {
+      "dedup_rate": 0.19437499999999996,
+      "docs_with_boilerplate_stripped": 4755,
+      "f1": 0.7832281701607979,
+      "hard_negative_merge": 0.0,
+      "precision": 1.0,
+      "recall": 0.6436935429909669,
+      "seconds": 22.200966599979438,
+      "template_overmerge": 0.0,
+      "throughput_mb_s": 0.4612831839692632,
+      "variant": "char_5"
+    },
+    {
+      "dedup_rate": 0.190125,
+      "docs_with_boilerplate_stripped": 4755,
+      "f1": 0.7747489239598279,
+      "hard_negative_merge": 0.0,
+      "precision": 1.0,
+      "recall": 0.6323185011709602,
+      "seconds": 17.683167200011667,
+      "template_overmerge": 0.0,
+      "throughput_mb_s": 0.5792126911939125,
+      "variant": "hybrid_word_char"
+    }
+  ],
+  "banding": [
+    {
+      "bands": 8,
+      "candidate_pairs": 458,
+      "candidates_per_doc": 0.05725,
+      "dedup_rate": 0.163875,
+      "f1": 0.7196401799100449,
+      "hard_negative_merge": 0.0,
+      "precision": 1.0,
+      "recall": 0.5620608899297423,
+      "rows": 16,
+      "seconds": 6.496048400003929,
+      "template_overmerge": 0.0,
+      "theory_p_at_op": 0.20420197350439973,
+      "theory_threshold": 0.8781260801866497
+    },
+    {
+      "bands": 16,
+      "candidate_pairs": 1325,
+      "candidates_per_doc": 0.165625,
+      "dedup_rate": 0.18674999999999997,
+      "f1": 0.7679307502061006,
+      "hard_negative_merge": 0.0,
+      "precision": 1.0,
+      "recall": 0.6232853797256608,
+      "rows": 8,
+      "seconds": 6.690420900005847,
+      "template_overmerge": 0.0,
+      "theory_p_at_op": 0.9470487961682148,
+      "theory_threshold": 0.7071067811865476
+    },
+    {
+      "bands": 32,
+      "candidate_pairs": 2796,
+      "candidates_per_doc": 0.3495,
+      "dedup_rate": 0.18700000000000006,
+      "f1": 0.7684384013185003,
+      "hard_negative_merge": 0.0,
+      "precision": 1.0,
+      "recall": 0.62395449983272,
+      "rows": 4,
+      "seconds": 6.960424699995201,
+      "template_overmerge": 0.0,
+      "theory_p_at_op": 0.9999999525011427,
+      "theory_threshold": 0.42044820762685725
+    },
+    {
+      "bands": 64,
+      "candidate_pairs": 811427,
+      "candidates_per_doc": 101.428375,
+      "dedup_rate": 0.18700000000000006,
+      "f1": 0.7684384013185003,
+      "hard_negative_merge": 0.0,
+      "precision": 1.0,
+      "recall": 0.62395449983272,
+      "rows": 2,
+      "seconds": 13.355898300011177,
+      "template_overmerge": 0.0,
+      "theory_p_at_op": 1.0,
+      "theory_threshold": 0.125
+    },
+    {
+      "bands": 128,
+      "candidate_pairs": 6708505,
+      "candidates_per_doc": 838.563125,
+      "dedup_rate": 0.18700000000000006,
+      "f1": 0.7682801235839342,
+      "hard_negative_merge": 0.0,
+      "precision": 0.9994640943193998,
+      "recall": 0.62395449983272,
+      "rows": 1,
+      "seconds": 50.901376600028016,
+      "template_overmerge": 0.0,
+      "theory_p_at_op": 1.0,
+      "theory_threshold": 0.0078125
+    }
+  ],
+  "cluster_hash": "53e3874668951812",
+  "cluster_purity": 1.0,
+  "config": {
+    "band_key_salt": 17,
+    "bands": 32,
+    "boilerplate": {
+      "enabled": true,
+      "first_k": 3,
+      "last_k": 3,
+      "mask_template_lines": true,
+      "max_strip_lines": 6,
+      "min_count": 10,
+      "min_count_frac": 0.01,
+      "min_line_chars": 8,
+      "template_min_count": 40,
+      "template_min_count_frac": 0.02,
+      "template_min_line_chars": 24
+    },
+    "char_shingles": 5,
+    "max_bucket_size": 256,
+    "max_char_shingles": 200000,
+    "max_pairs_per_doc": 4096,
+    "min_jaccard": 0.8,
+    "num_perm": 128,
+    "policy": {
+      "keep_boilerplate": false,
+      "numeric_conflict_guard": true,
+      "numeric_jaccard_min": 0.34,
+      "numeric_min_tokens": 1,
+      "representative": "longest",
+      "semantic_conflict_guard": true,
+      "semantic_keys": [
+        "answer",
+        "code"
+      ]
+    },
+    "rows": 4,
+    "seed": 20240501,
+    "shingle_mode": "word",
+    "word_shingles": 5
+  },
+  "contamination": {
+    "after_dedup": {
+      "docs_overlap_10pct": 175,
+      "docs_overlap_50pct": 113,
+      "docs_with_overlap": 179,
+      "examples": [
+        "Home | Products | Solutions | Pricing | Docs | Blog | Contact\nWe use cookies to improve your experience. By continuing you agree to our Cookie Policy.\nRiszenmi ",
+        "Home | Products | Solutions | Pricing | Docs | Blog | Contact\nWe use cookies to improve your experience. By continuing you agree to our Cookie Policy.\nThasilsil",
+        "Tharador Normiquist Kaen Risrisra Polzenquist Entenquist Dorlopol\n\nMost accounts of the tribunal describe a distributed shift in the precedent. A distributed cl",
+        "Home | Products | Solutions | Pricing | Docs | Blog | Contact\nWe use cookies to improve your experience. By continuing you agree to our Cookie Policy.\nZenthanor",
+        "Home | Products | Solutions | Pricing | Docs | Blog | Contact\nWe use cookies to improve your experience. By continuing you agree to our Cookie Policy.\nTenpolris"
+      ],
+      "max_doc_containment": 1.0,
+      "n_eval_docs": 180,
+      "n_eval_tokens": 36489,
+      "threshold": 13,
+      "token_containment": 0.5853544903943654
+    },
+    "after_explicit_purge": {
+      "docs_overlap_10pct": 164,
+      "docs_overlap_50pct": 0,
+      "docs_with_overlap": 178,
+      "examples": [
+        "Home | Products | Solutions | Pricing | Docs | Blog | Contact\nWe use cookies to improve your experience. By continuing you agree to our Cookie Policy.\nRiszenmi ",
+        "Home | Products | Solutions | Pricing | Docs | Blog | Contact\nWe use cookies to improve your experience. By continuing you agree to our Cookie Policy.\nThasilsil",
+        "Tharador Normiquist Kaen Risrisra Polzenquist Entenquist Dorlopol\n\nMost accounts of the tribunal describe a distributed shift in the precedent. A distributed cl",
+        "Home | Products | Solutions | Pricing | Docs | Blog | Contact\nWe use cookies to improve your experience. By continuing you agree to our Cookie Policy.\nZenthanor",
+        "Home | Products | Solutions | Pricing | Docs | Blog | Contact\nWe use cookies to improve your experience. By continuing you agree to our Cookie Policy.\nTenpolris"
+      ],
+      "max_doc_containment": 0.4426229508196721,
+      "n_eval_docs": 180,
+      "n_eval_tokens": 36489,
+      "threshold": 13,
+      "token_containment": 0.21869604538354023
+    },
+    "eval_docs": 180,
+    "purged_docs": 79,
+    "raw": {
+      "docs_overlap_10pct": 175,
+      "docs_overlap_50pct": 116,
+      "docs_with_overlap": 179,
+      "examples": [
+        "Home | Products | Solutions | Pricing | Docs | Blog | Contact\nWe use cookies to improve your experience. By continuing you agree to our Cookie Policy.\nRiszenmi ",
+        "Home | Products | Solutions | Pricing | Docs | Blog | Contact\nWe use cookies to improve your experience. By continuing you agree to our Cookie Policy.\nThasilsil",
+        "Tharador Normiquist Kaen Risrisra Polzenquist Entenquist Dorlopol\n\nMost accounts of the tribunal describe a distributed shift in the precedent. A distributed cl",
+        "Home | Products | Solutions | Pricing | Docs | Blog | Contact\nWe use cookies to improve your experience. By continuing you agree to our Cookie Policy.\nZenthanor",
+        "Home | Products | Solutions | Pricing | Docs | Blog | Contact\nWe use cookies to improve your experience. By continuing you agree to our Cookie Policy.\nTenpolris"
+      ],
+      "max_doc_containment": 1.0,
+      "n_eval_docs": 180,
+      "n_eval_tokens": 36489,
+      "threshold": 13,
+      "token_containment": 0.6037984049987668
+    }
+  },
+  "corpus": {
+    "bytes": 54314527,
+    "docs": 42052,
+    "docs_with_boilerplate": 18174,
+    "positive_pairs": 15987,
+    "template_pairs": 3360
+  },
+  "deterministic_across_runs": true,
+  "economics": {
+    "one_pb_ia": {
+      "compute_usd": 3758.169934640523,
+      "node_hours": 4084.967320261438,
+      "node_mb_s": 68.0,
+      "storage_usd": 25000.0,
+      "storage_usd_per_tb_month": 12.5,
+      "tb_per_node_hr": 0.2448,
+      "total_per_tb": 28.758169934640524,
+      "total_usd": 28758.169934640522,
+      "usd_per_tb": 3.7581699346405237
+    },
+    "one_pb_std": {
+      "compute_usd": 3758.169934640523,
+      "node_hours": 4084.967320261438,
+      "node_mb_s": 68.0,
+      "storage_usd": 46000.0,
+      "storage_usd_per_tb_month": 23.0,
+      "tb_per_node_hr": 0.2448,
+      "total_per_tb": 49.75816993464052,
+      "total_usd": 49758.16993464052,
+      "usd_per_tb": 3.7581699346405237
+    },
+    "one_tb": {
+      "compute_usd": 3.7581699346405237,
+      "node_hours": 4.0849673202614385,
+      "node_mb_s": 68.0,
+      "storage_usd": 25.0,
+      "storage_usd_per_tb_month": 12.5,
+      "tb_per_node_hr": 0.2448,
+      "total_per_tb": 28.758169934640524,
+      "total_usd": 28.758169934640524,
+      "usd_per_tb": 3.7581699346405237
+    }
+  },
+  "minhash_abs_error_mean": 0.04299156315910393,
+  "pair_metrics": {
+    "cluster_recall": 0.6240695565146682,
+    "f1": 0.768525650901248,
+    "hard_negative_merge": 0.0,
+    "precision": 1.0,
+    "predicted_pairs": 9977,
+    "recall": 0.6240695565146682,
+    "template_overmerge": 0.0,
+    "threshold": 0.8,
+    "tp": 9977
+  },
+  "run": {
+    "boilerplate": {
+      "boundary_candidates": 101108,
+      "enabled": true,
+      "learned_lines": 7,
+      "template_lines": 0,
+      "template_threshold_docs": 842,
+      "threshold_docs": 421,
+      "top": [
+        [
+          "© <n> example corp. all rights reserved.",
+          14983
+        ],
+        [
+          "privacy policy | terms of service | accessibility | sitemap",
+          14983
+        ],
+        [
+          "home | products | solutions | pricing | docs | blog | contact",
+          14668
+        ],
+        [
+          "we use cookies to improve your experience. by continuing you agree to our cookie policy.",
+          14668
+        ],
+        [
+          "redistribution requires attribution and preservation of this notice.",
+          3351
+        ],
+        [
+          "license notice: this document is provided under the example open content license v<n>.<n>.",
+          1786
+        ],
+        [
+          "payment due within <n> days. thank you for your business.",
+          1120
+        ],
+        [
+          "item: widget qty: <n> unit price: <n>",
+          165
+        ]
+      ]
+    },
+    "boilerplate_chars_stripped": 4262606,
+    "bucket_hist": {
+      ">=4096": 0,
+      "[1,2)": 925383,
+      "[1024,4096)": 0,
+      "[128,256)": 0,
+      "[16,32)": 23,
+      "[2,4)": 109715,
+      "[256,1024)": 0,
+      "[32,64)": 4,
+      "[4,8)": 664,
+      "[64,128)": 2,
+      "[8,16)": 71
+    },
+    "byte_reduction": 0.19265805260533708,
+    "bytes_in": 54314527,
+    "bytes_kept": 43850396,
+    "candidate_pairs": 39298,
+    "cluster_hist": {
+      "1": 28101,
+      "2": 3974,
+      "3": 2001
+    },
+    "clusters": 34076,
+    "config_hash": "2233a67189506cd4",
+    "dedup_rate": 0.18966993246456765,
+    "docs_in": 42052,
+    "docs_kept": 34076,
+    "docs_with_boilerplate_stripped": 25015,
+    "exact_dups": 5991,
+    "exact_groups": 36061,
+    "exact_seconds": 0.15201070002513006,
+    "lsh_theory": {
+      "bands": 32,
+      "p_at_0.5": 0.8732112136229997,
+      "p_at_0.8": 0.9999999525011427,
+      "rows": 4,
+      "threshold": 0.42044820762685725
+    },
+    "max_cluster": 3,
+    "normalise_seconds": 17.979393799963873,
+    "pair_stats": {
+      "buckets": 1035862,
+      "capped_docs": 0,
+      "hot_bucket_keys": [],
+      "multi_buckets": 110479,
+      "raw_pairs": 142986,
+      "records": 1153952,
+      "skipped_buckets": 0,
+      "skipped_docs": 0,
+      "unique_pairs": 39298
+    },
+    "pairs_above_threshold": 1985,
+    "peak_rss_mb": 383.5,
+    "seconds": {
+      "estimate": 0.5253197999554686,
+      "lsh": 3.297658000024967,
+      "prepare": 18.131404499989003,
+      "signatures": 14.11764030001359,
+      "total": 38.014718499965966,
+      "unionfind": 0.008875499945133924
+    },
+    "signature_bytes": 36926464,
+    "signatures": 4615808,
+    "throughput_mb_s": 1.4287762514945002,
+    "transitive_closure": {
+      "clusters": 34076,
+      "dedup_rate": 0.18966993246456768,
+      "docs": 42052,
+      "max_cluster": 3,
+      "mean_cluster": 1.2340650311069374,
+      "merged_docs": 7976,
+      "p99_cluster": 3.0,
+      "singletons": 28101
+    },
+    "unique_content_groups": 36061
+  },
+  "theory_grid": [
+    {
+      "bands": 128,
+      "p_at_0.7": 1.0,
+      "p_at_0.8": 1.0,
+      "p_at_0.9": 1.0,
+      "rows": 1,
+      "threshold": 0.0078125
+    },
+    {
+      "bands": 64,
+      "p_at_0.7": 1.0,
+      "p_at_0.8": 1.0,
+      "p_at_0.9": 1.0,
+      "rows": 2,
+      "threshold": 0.125
+    },
+    {
+      "bands": 32,
+      "p_at_0.7": 0.9998471708406208,
+      "p_at_0.8": 0.9999999525011427,
+      "p_at_0.9": 0.9999999999999986,
+      "rows": 4,
+      "threshold": 0.42044820762685725
+    },
+    {
+      "bands": 16,
+      "p_at_0.7": 0.6132677123375208,
+      "p_at_0.8": 0.9470487961682148,
+      "p_at_0.9": 0.9998774538341496,
+      "rows": 8,
+      "threshold": 0.7071067811865476
+    },
+    {
+      "bands": 8,
+      "p_at_0.7": 0.026279151579851945,
+      "p_at_0.8": 0.20420197350439973,
+      "p_at_0.9": 0.8059234243440475,
+      "rows": 16,
+      "threshold": 0.8781260801866497
+    },
+    {
+      "bands": 4,
+      "p_at_0.7": 4.41763751189983e-05,
+      "p_at_0.8": 0.0031653622284283367,
+      "p_at_0.9": 0.13043378704462483,
+      "rows": 32,
+      "threshold": 0.9576032806985737
+    },
+    {
+      "bands": 2,
+      "p_at_0.7": 2.4395219178074967e-10,
+      "p_at_0.8": 1.2554199529946075e-06,
+      "p_at_0.9": 0.0023566468310239896,
+      "rows": 64,
+      "threshold": 0.9892280131939755
+    },
+    {
+      "bands": 1,
+      "p_at_0.7": 0.0,
+      "p_at_0.8": 3.9401815143946806e-13,
+      "p_at_0.9": 1.390084523822388e-06,
+      "rows": 128,
+      "threshold": 1.0
+    }
+  ],
+  "threshold_sweep": [
+    {
+      "cluster_recall": 0.6240695565146682,
+      "f1": 0.768525650901248,
+      "hard_negative_merge": 0.0,
+      "precision": 1.0,
+      "predicted_pairs": 9977,
+      "recall": 0.6240695565146682,
+      "template_overmerge": 0.0,
+      "threshold": 0.5,
+      "tp": 9977
+    },
+    {
+      "cluster_recall": 0.6240695565146682,
+      "f1": 0.768525650901248,
+      "hard_negative_merge": 0.0,
+      "precision": 1.0,
+      "predicted_pairs": 9977,
+      "recall": 0.6240695565146682,
+      "template_overmerge": 0.0,
+      "threshold": 0.6,
+      "tp": 9977
+    },
+    {
+      "cluster_recall": 0.6240695565146682,
+      "f1": 0.768525650901248,
+      "hard_negative_merge": 0.0,
+      "precision": 1.0,
+      "predicted_pairs": 9977,
+      "recall": 0.6240695565146682,
+      "template_overmerge": 0.0,
+      "threshold": 0.7,
+      "tp": 9977
+    },
+    {
+      "cluster_recall": 0.6240695565146682,
+      "f1": 0.768525650901248,
+      "hard_negative_merge": 0.0,
+      "precision": 1.0,
+      "predicted_pairs": 9977,
+      "recall": 0.6240695565146682,
+      "template_overmerge": 0.0,
+      "threshold": 0.75,
+      "tp": 9977
+    },
+    {
+      "cluster_recall": 0.6240695565146682,
+      "f1": 0.768525650901248,
+      "hard_negative_merge": 0.0,
+      "precision": 1.0,
+      "predicted_pairs": 9977,
+      "recall": 0.6240695565146682,
+      "template_overmerge": 0.0,
+      "threshold": 0.8,
+      "tp": 9977
+    },
+    {
+      "cluster_recall": 0.6240695565146682,
+      "f1": 0.7276561878233188,
+      "hard_negative_merge": 0.0,
+      "precision": 1.0,
+      "predicted_pairs": 9143,
+      "recall": 0.5719021705135423,
+      "template_overmerge": 0.0,
+      "threshold": 0.85,
+      "tp": 9143
+    },
+    {
+      "cluster_recall": 0.6240695565146682,
+      "f1": 0.6944591890898698,
+      "hard_negative_merge": 0.0,
+      "precision": 1.0,
+      "predicted_pairs": 8504,
+      "recall": 0.5319321949083631,
+      "template_overmerge": 0.0,
+      "threshold": 0.9,
+      "tp": 8504
+    },
+    {
+      "cluster_recall": 0.6240695565146682,
+      "f1": 0.6749274761707419,
+      "hard_negative_merge": 0.0,
+      "precision": 1.0,
+      "predicted_pairs": 8143,
+      "recall": 0.5093513479702259,
+      "template_overmerge": 0.0,
+      "threshold": 0.95,
+      "tp": 8143
+    }
+  ]
+}
